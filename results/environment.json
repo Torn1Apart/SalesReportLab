@@ -1,0 +1,21 @@
+{
+  "python": "3.9.12",
+  "implementation": "CPython",
+  "os": "Windows-10-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "logical_cpus": 16,
+  "seed": 2026,
+  "repeats": 5,
+  "timer": "perf_counter_ns",
+  "memory": "tracemalloc",
+  "time_unit": "milliseconds; median total of post-history update calls",
+  "full_peak_kib": "Peak during a separate rebuild of the final input.",
+  "incremental_retained_kib": "Retained after processing the full stream.",
+  "incremental_peak_kib": "Peak while building state across all batches.",
+  "exclusions": "Input event objects, lists, initial history processing for timed warm cases, CSV parsing, I/O, SQL validation, rendering. Memory excludes preallocated input.",
+  "late_rate": "Target fraction of first-time purchases backdated by 1 to 7 days.",
+  "duplicate_rate": "Target probability of replay after the first purchase.",
+  "verified_updates": "All measured boundaries also matched an independent SQLite GROUP BY oracle.",
+  "order": "Alternates between repeats; a prior untimed correctness pass exercises both methods."
+}
