@@ -1,5 +1,3 @@
-"""Generate reproducible sales streams and compare exact daily reports."""
-
 import argparse
 import csv
 import gc
